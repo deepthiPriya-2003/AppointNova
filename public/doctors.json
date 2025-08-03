@@ -1,0 +1,101 @@
+[{
+    "id": 1,
+    "name": "Dr. Arjun Mehta",
+    "speciality": "Cardiologist",
+    "experience": "12 years",
+    "fee": "₹800",
+    "availability": "Mon-Fri, 10AM-4PM",
+    "image": "https://res.cloudinary.com/dpj5lzzyz/image/upload/v1754229071/cheerful-medic-standing-with-arms-crossed_tqff6w.jpg",
+    "status":"Available Today",
+    "description": "An accomplished cardiologist with over 12 years of experience, Dr. Arjun Mehta is known for his precise diagnosis and friendly demeanor. He specializes in the prevention, diagnosis, and treatment of heart-related conditions, including hypertension and cardiac arrhythmias. Patients admire his thorough approach, modern techniques, and empathetic care. Dr. Mehta ensures that every patient feels heard and informed throughout the treatment process. With a deep understanding of cardiovascular health, he emphasizes lifestyle modifications along with medical care. His dedication to ongoing education and advanced tools ensures he provides top-tier heart care. Based in Mumbai, he is a go-to expert for heart wellness."
+},
+  {
+    "id": 2,
+    "name": "Dr. Priya Sharma",
+    "speciality": "Dermatologist",
+    "experience": "8 years",
+    "fee": "₹600",
+    "availability": "Mon-Sat, 11AM-5PM",
+    "image": "https://res.cloudinary.com/dpj5lzzyz/image/upload/v1754229127/smiling-young-woman-holding-stethoscope_yog3wo.jpg",
+    "status":"Available Today",
+    "description": "Dr. Priya Sharma is a trusted dermatologist with 8 years of clinical experience in treating a wide range of skin, hair, and nail disorders. Known for her gentle approach, she provides customized solutions for issues like acne, eczema, pigmentation, and cosmetic skin concerns. Her deep knowledge of aesthetic dermatology helps patients achieve healthier, glowing skin with the latest treatment options. Dr. Sharma believes in holistic skin health and educates her patients about daily skincare and preventive practices. She maintains a warm rapport and ensures her patients feel comfortable throughout the treatment journey. Her clinic in Delhi is popular for its personalized service and modern care."
+},
+  {
+    "id": 3,
+    "name": "Dr. Rahul Verma",
+    "speciality": "Neurologist",
+    "experience": "10 years",
+    "fee": "₹1000",
+    "availability": "Mon-Fri, 9AM-2PM",
+    "image": "https://res.cloudinary.com/dpj5lzzyz/image/upload/v1754229657/doctor-with-his-arms-crossed-white-background_afepep.jpg",
+    "status":"Fully Booked",
+    "description": "With over a decade of experience in neurology, Dr. Rahul Verma offers comprehensive care for patients with complex neurological conditions. His expertise spans migraines, epilepsy, stroke recovery, and nerve disorders. He blends clinical knowledge with a calm, analytical approach to identify issues accurately and recommend effective treatments. Patients value his patience and clarity in explaining even the most complicated diagnoses. Dr. Verma stays updated with evolving neurological practices, offering therapies that align with global standards. His clinic in Bangalore provides a peaceful environment for those seeking relief from chronic or acute neurological issues."
+},
+  {
+    "id": 4,
+    "name": "Dr. Sneha Reddy",
+    "speciality": "Pediatrician",
+    "experience": "6 years",
+    "fee": "₹500",
+    "availability": "Mon-Sun, 9AM-1PM",
+    "image": "https://res.cloudinary.com/dpj5lzzyz/image/upload/v1754230803/female-doctor-hospital_zjkogl.jpg",
+    "status":"Available Today",
+    "description": "Dr. Sneha Reddy is a compassionate pediatrician dedicated to the health and development of children from infancy through adolescence. With 6 years of experience, she is skilled in managing childhood illnesses, developmental screenings, and vaccination schedules. Parents often praise her for her friendly attitude and the comfort she brings to young patients. Dr. Reddy uses playful and reassuring techniques to minimize fear in children during consultations. She strongly believes in preventive care and takes time to guide parents on nutrition, hygiene, and growth milestones. Her Hyderabad clinic is a trusted place for children's health and well-being."
+},
+  {
+    "id": 5,
+    "name": "Dr. Vinod Khatri",
+    "speciality": "Orthopedic",
+    "experience": "15 years",
+    "fee": "₹900",
+    "availability": "Mon-Fri, 2PM-6PM",
+    "image": "https://res.cloudinary.com/dpj5lzzyz/image/upload/v1754230004/medium-shot-doctor-wearing-lab-coat_as4ory.jpg",
+    "status":"Available Today",
+    "description": "An orthopedic specialist with over 15 years of hands-on experience, Dr. Vinod Khatri is widely respected for his work in joint replacements, sports injuries, and trauma care. His surgical precision and post-operative rehabilitation plans help patients regain mobility and live pain-free lives. Dr. Khatri is known for tailoring treatment plans based on individual lifestyle needs and age-related conditions. Whether it's a complex fracture or arthritis management, he ensures a supportive and informed healing process. His patients appreciate his clear communication and empathetic nature. Operating from Chennai, he remains a preferred choice for bone and joint care."
+  },
+  {
+    "id": 6,
+    "name": "Dr. Anjali Pandey",
+    "speciality": "Gynecologist",
+    "experience": "11 years",
+    "fee": "₹700",
+    "availability": "Mon-Sat, 10AM-4PM",
+    "image": "https://res.cloudinary.com/dpj5lzzyz/image/upload/v1754231035/young-woman-doctor-with-stethoscope-hospital_wk4qub.jpg",
+    "status":"On Leave",
+    "description": "Dr. Anjali Pandey is an experienced gynecologist committed to supporting women's health through all stages of life. With 11 years of clinical practice, she specializes in reproductive health, pregnancy care, menstrual issues, and hormonal concerns. She offers a safe, non-judgmental space where patients feel heard and respected. Dr. Deshmukh emphasizes preventive screenings and educates her patients on fertility, contraception, and wellness. Her patient-first approach makes her a reliable guide during pregnancy and postpartum. Based in Pune, she is known for her ability to combine scientific knowledge with genuine care and understanding."
+  },
+  {
+    "id": 7,
+    "name": "Dr. Rakesh Gupta",
+    "speciality": "ENT Specialist",
+    "experience": "9 years",
+    "fee": "₹600",
+    "availability": "Tue-Sat, 1PM-6PM",
+    "image": "https://res.cloudinary.com/dpj5lzzyz/image/upload/v1754230783/portrait-smiling-handsome-male-doctor-man_ibobax.jpg",
+    "status":"Available Today",
+    "description": "As an ENT specialist with 9 years of experience, Dr. Rakesh Gupta treats a range of conditions affecting the ears, nose, and throat with high accuracy and care. He is proficient in managing hearing loss, sinus infections, nasal polyps, and throat disorders using both medical and minor surgical procedures. His methodical approach and attention to detail ensure early diagnosis and fast recovery. Dr. Gupta's patients appreciate his ability to listen and explain the problem in simple terms. He believes in reducing patient discomfort and providing lasting relief. His clinic in Ahmedabad is equipped to handle both routine and complex ENT cases."
+
+  },
+  {
+    "id": 8,
+    "name": "Dr. Meena Iyer",
+    "speciality": "Psychiatrist",
+    "experience": "13 years",
+    "fee": "₹950",
+    "availability": "Mon-Fri, 10AM-3PM",
+    "image": "https://res.cloudinary.com/dpj5lzzyz/image/upload/v1754230830/confident-doctor-clinic_lujxqh.jpg",
+    "status":"Available Today",
+    "description": "Dr. Meena Iyer is a highly regarded psychiatrist who brings over 13 years of experience in mental health care. She works with individuals struggling with anxiety, depression, stress disorders, and emotional trauma. Dr. Iyer follows a patient-centric approach, focusing on building trust and creating a safe space for open communication. She combines psychotherapy, counseling, and medication where appropriate, depending on each patient’s unique needs. Her calm demeanor and deep empathy help patients feel supported throughout their healing journey. Based in Kolkata, she advocates for mental health awareness and the destigmatization of psychiatric care."
+  },
+  {
+    "id": 9,
+    "name": "Dr. Karan Malhotra",
+    "speciality": "General Physician",
+    "experience": "7 years",
+    "fee": "₹400",
+    "availability": "Daily, 9AM-9PM",
+    "image": "https://res.cloudinary.com/dpj5lzzyz/image/upload/v1754231002/hospital-healthcare-workers-covid-19-treatment-concept-young-doctor-scrubs-making-daily-errands-clinic-listening-patient-symptoms-look-camera-professional-physician-curing-diseases_sb3fcn.jpg",
+    "status":"On Leave",
+    "description": "Dr. Karan Malhotra is a general physician with 7 years of experience in treating a wide spectrum of everyday health concerns. He is known for his friendly attitude, thorough checkups, and timely diagnosis of ailments such as fever, flu, infections, and chronic lifestyle diseases. Dr. Malhotra emphasizes preventive care and educates patients on healthy habits and nutrition. His clinic remains open daily, providing accessible healthcare to all age groups. With a focus on holistic recovery, he ensures that each patient receives personalized treatment. His practice in Lucknow is a dependable first step for any health issue."
+ }
+]

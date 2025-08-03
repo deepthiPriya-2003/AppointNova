@@ -1,0 +1,144 @@
+.bg-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width:100vw;
+    background-image: url("https://res.cloudinary.com/dpj5lzzyz/image/upload/v1754121361/v870-mynt-14_x61m3k.jpg");
+    color:#003366;
+    overflow: scroll;
+    scrollbar-width: none;
+    background-size: cover;
+    
+
+
+}
+
+.doctor-profile-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height:90vh;
+    width:90vw;
+    background-color: transparent;
+    border: 2px, solid;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    border-color: #333333;
+    backdrop-filter: blur(3px);
+    background-size: cover;
+    padding-bottom: 15px;
+     color:#003366;
+    box-shadow:0 4px 8px rgb(0, 0, 0,1)
+    
+    
+    
+}
+
+.doctor-profile-info{
+    display: flex;
+    flex-direction: row;
+    height:53vh;
+    width:60vw;
+    background-color: transparent;
+    font-size: 20px;
+    margin-bottom: 10px;
+    border-color: #333333;
+    background-size: cover;
+    padding-bottom: 3px;
+    color:#003366;
+    
+    
+    
+    
+}
+
+
+.doc-image-container{
+    width:500px;
+    text-align: center;
+    
+    
+    
+
+}
+
+.doc-profile-image{
+    height:400px;
+    width:500px;
+    background-size: cover;
+    border-radius: 5px;
+    padding-bottom:0px ;
+}
+
+.doc-description{
+    margin-bottom: 20px;
+    font-weight: bold;
+    padding:3px;
+    
+}
+
+.back-button{
+    align-self: flex-start;
+    background-color: transparent;
+    border-radius: 3px;
+    margin-left:3px;
+}
+
+@media screen and (max-width:768px){
+    .doc-image-container{
+    width:300px;
+    text-align: center;
+    
+    
+    
+
+}
+
+.doctor-profile-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height:98vh;
+    width:95vw;
+}
+
+.doc-profile-image{
+    height:120px;
+    width:300px;
+    background-size: cover;
+    border-radius: 5px;
+    padding-bottom:0px ;
+}
+
+.doctor-profile-info{
+    display: flex;
+    flex-direction: column;
+    height:70vh;
+    width:60vw;
+    background-color: transparent;
+    font-size: 10px;
+    margin-bottom: 10px;
+    border-color: #333333;
+    background-size: cover;
+    padding-bottom: 3px;
+    color:#003366;
+    
+    
+    
+    
+    
+}
+
+.doc-description{
+    margin-bottom: 10px;
+    font-weight: bold;
+    height:20vh;
+    padding:3px;
+    overflow: scroll;
+    scrollbar-width: none;
+    
+}
+
+}

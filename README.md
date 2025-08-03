@@ -1,70 +1,59 @@
-# Getting Started with Create React App
+# AppointNova
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+*AppointNova* is a simple healthcare appointment booking web application. It allows users to view doctor details and book appointments based on available time slots. This project is built using React and demonstrates basic routing, UI design, and dynamic content rendering using static JSON data.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Tools / Libraries Used
 
-### `npm start`
+- *React.js* – For building the frontend UI
+- *React Router Dom* – To handle page navigation and route parameters
+- *Bootstrap* – For responsive layouts and component styling
+- *CSS* – For custom styling and layout adjustments
+- *JavaScript* – For adding interactivity and logic
+- *Static JSON Data* – Used to simulate doctor details and appointment data
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Improvements with More Time
 
-### `npm test`
+If given more time, I would enhance the app with the following features:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Set up a real *backend using Node.js and Express*
+- Add *authentication* for patients and doctors
+- Store and manage appointment data using *SQL*
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Challenges Faced and Solutions
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 1. Dynamic Routing with Parameters
+*Challenge:* Faced issues while passing doctor IDs through URLs and accessing them on the profile page.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+*Solution:* Learned how to fetch static data with url and get details dynamically.
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 2. Displaying Doctor Images
+*Challenge:* The image URLs in the dummy JSON data were not loading properly.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+*Solution:* Replaced broken image links with accessible and royalty-free image URLs from freepik.com and created URLS using cloud.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### 3. Showing Confirmation Popup
+*Challenge:* Wanted to display a clear popup message after a user books an appointment.
 
-## Learn More
+*Solution:* Used Bootstrap modal components and placed it in the center with a message like  
+“Please be available at the mentioned time slot.”
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 4. Styling 
+*Challenge:* As I didn’t use Tailwind CSS, making the layout responsive required extra effort.
 
-### Code Splitting
+*Solution:* Used Bootstrap’s grid system along with custom CSS and media queries to ensure responsiveness across devices.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This project helped me strengthen my understanding of React, routing, UI design, and handling static data. I look forward to improving it further and integrating a full backend system.

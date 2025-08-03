@@ -1,0 +1,123 @@
+.bg-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width:100vw;
+    background-image: url("https://res.cloudinary.com/dpj5lzzyz/image/upload/v1754121361/v870-mynt-14_x61m3k.jpg");
+    color:#003366;
+    overflow: scroll;
+    scrollbar-width: none;
+    background-size: cover;
+    
+
+
+}
+
+.booking-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height:90vh;
+    width:55vw;
+    background-color: transparent;
+    border: 2px, solid;
+    border-radius: 6px;
+    border-color: #333333;
+    backdrop-filter: blur(3px);
+    background-size: cover;
+    color:#003366;
+    box-shadow:0 4px 8px rgb(0, 0, 0,1);
+    padding-top:20px;
+    
+    
+    
+    
+}
+.form-group {
+  position: relative;
+  margin-top: 25px;
+  width: 250px;
+}
+
+.form-group input {
+  background-color: #f7f8f9;
+  width: 335px;
+  height: 40px;
+  border: 1px solid #cbcbcb;
+  border-radius: 6px;
+  opacity: 1;
+  padding: 12px 10px 12px 10px;
+  border: 1px solid #cbcbcb;
+  border-radius: 5px;
+  font-size: 16px;
+
+  outline: none;
+}
+
+
+
+
+.button-styling{
+    background-color:#003366 ;
+    margin-bottom:5px;
+}
+
+
+
+.space-alignment{
+    margin-top:10px;
+    margin-left:30px;
+}
+
+
+.star {
+  color: #dd4a3d;
+}
+
+.link-item{
+    text-decoration: none;
+}
+
+
+@media screen and (max-width:768px){ 
+
+  .booking-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    height:100vh;
+    width:95vw;
+    
+  } 
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+  position: relative;
+  width: 250px;
+}
+
+.form-group input {
+  background-color: #f7f8f9;
+  width: 250px;
+  height: 40px;
+  border: 1px solid #cbcbcb;
+  border-radius: 6px;
+  opacity: 1;
+  padding: 2px 1px 2px 1px;
+  border: 1px solid #cbcbcb;
+  border-radius: 5px;
+  font-size: 16px;
+
+  outline: none;
+}
+
+.space-alignment{
+    margin-top:3px;
+    margin-left:8px;
+}
+}
